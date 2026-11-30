@@ -1,0 +1,17 @@
+[
+    {
+      "icon": "american-football-outline",
+      "name": "Action sheet",
+      "redirectTo": "/action-sheet"
+    },
+    {
+      "icon": "alert-circle-outline",
+      "name": "Alert",
+      "redirectTo": "/alert"
+    },
+    {
+      "icon": "flash-outline",
+      "name": "Form",
+      "redirectTo": "/input"
+    }
+]
